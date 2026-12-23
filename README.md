@@ -92,9 +92,7 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
   <img src="https://github-profile-summary-cards-steel.vercel.app/api/cards/most-commit-language?username=tuanda2309&theme=tokyonight" width="32%" alt="Most committed language" />
   <img src="https://github-profile-summary-cards-steel.vercel.app/api/cards/productive-time?username=tuanda2309&theme=tokyonight&utcOffset=7" width="32%" alt="Productive time" />
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tuanda2309&theme=tokyo-night&area=true&hide_border=true" width="100%" alt="Activity graph" />
-</p>
+
 <p align="center">
   <img src="images/wakatime_weekly_language_stats.svg" alt="Weekly language stats" />
   <img src="images/wakatime_weekly_project_stats.svg" alt="Weekly project stats" />
