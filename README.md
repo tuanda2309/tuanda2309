@@ -49,8 +49,6 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
   <tr>
     <td><b>App development</b></td>
     <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" /><br><sub>C++</sub></td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="40" height="40" alt="Kotlin" /><br><sub>Kotlin</sub></td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React" /><br><sub>React</sub></td>
     <td align="center" width="96"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="40" height="40" alt="Firebase" /><br><sub>Firebase</sub></td>
     <td width="96"></td>
   </tr>
