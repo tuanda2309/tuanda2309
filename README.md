@@ -68,8 +68,8 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
 
 | Project | What it does | Try it |
 |:--|:--|:--|
-| [**VSDAT**](https://github.com/tuanda2309/Vietnam_Stock_Data_Analysis_Terminal_VSDAT)<br><sub>Flask, React</sub> | Look up and analyse Vietnamese stocks with technical charts and Excel report export | [Live demo](https://vsdat-frontend.onrender.com/) |
-| [**Cat Adventure World**](https://github.com/tuanda2309/Cat-Adventure-World)<br><sub>2D platformer</sub> | A small cat’s journey home, inspired by my real cat | [Play on itch.io](https://mfs06mt.itch.io/cat-adventure-world)<br>[Video](https://youtu.be/5c8FWt803rc) |
+| [**VSDAT**](https://github.com/tuanda2309/Vietnam_Stock_Data_Analysis_Terminal_VSDAT)<br><sub>AI</sub> | Look up and analyse Vietnamese stocks with technical charts and Excel report export | [Live demo](https://vsdat-frontend.onrender.com/) |
+| [**Cat Adventure World**](https://github.com/tuanda2309/Cat-Adventure-World)<br><sub>Unity</sub> | A small cat’s journey home, inspired by my real cat | [Play on itch.io](https://mfs06mt.itch.io/cat-adventure-world)<br>[Video](https://youtu.be/5c8FWt803rc) |
 | [**LingBook**](https://github.com/tuanda2309/LingBook)<br><sub>Kotlin, Firebase</sub> | Android app for learning English with lessons, flashcards and progress tracking | [Video](https://www.youtube.com/watch?v=KPilzAfyCqk) |
 
 ## GitHub stats
