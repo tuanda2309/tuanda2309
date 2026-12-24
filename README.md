@@ -66,11 +66,11 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
 
 ## Featured projects
 
-| Project | What it does | Try it |
-|:--|:--|:--|
-| [**VSDAT**](https://github.com/tuanda2309/Vietnam_Stock_Data_Analysis_Terminal_VSDAT)<br><sub>AI</sub> | Look up and analyse Vietnamese stocks with technical charts and Excel report export | [Live demo](https://vsdat-frontend.onrender.com/) |
-| [**Cat Adventure World**](https://github.com/tuanda2309/Cat-Adventure-World)<br><sub>Unity, C#</sub> | A small cat’s journey home, inspired by my real cat | [Play on itch.io](https://mfs06mt.itch.io/cat-adventure-world)<br>[Video](https://youtu.be/5c8FWt803rc) |
-| [**LingBook**](https://github.com/tuanda2309/LingBook)<br><sub>Kotlin, Firebase</sub> | Android app for learning English with lessons, flashcards and progress tracking | [Video](https://www.youtube.com/watch?v=KPilzAfyCqk) |
+| Preview | Project |
+|:--:|:--|
+| <a href="https://github.com/tuanda2309/Vietnam_Stock_Data_Analysis_Terminal_VSDAT"><img src="images/projects/vsdat.gif" width="360" alt="VSDAT screenshots" /></a> | [**VSDAT**](https://github.com/tuanda2309/Vietnam_Stock_Data_Analysis_Terminal_VSDAT)<br><sub>AI</sub><br>Look up and analyse Vietnamese stocks with technical charts and Excel report export<br>[Live demo](https://vsdat-frontend.onrender.com/) |
+| <a href="https://github.com/tuanda2309/Cat-Adventure-World"><img src="images/projects/cat-adventure.gif" width="360" alt="Cat Adventure World screenshots" /></a> | [**Cat Adventure World**](https://github.com/tuanda2309/Cat-Adventure-World)<br><sub>Unity, C#</sub><br>A small cat’s journey home, inspired by my real cat<br>[Play on itch.io](https://mfs06mt.itch.io/cat-adventure-world)<br>[Video](https://youtu.be/5c8FWt803rc) |
+| <a href="https://github.com/tuanda2309/LingBook"><img src="images/projects/lingbook.gif" width="360" alt="LingBook screenshots" /></a> | [**LingBook**](https://github.com/tuanda2309/LingBook)<br><sub>Kotlin, Firebase</sub><br>Android app for learning English with lessons, flashcards and progress tracking<br>[Video](https://www.youtube.com/watch?v=KPilzAfyCqk) |
 
 ## GitHub stats
 
