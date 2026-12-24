@@ -105,7 +105,3 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
     <img src="https://raw.githubusercontent.com/tuanda2309/tuanda2309/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my contributions" />
   </picture>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tuanda2309&label=Profile+views&color=70a5fd&style=flat-square" alt="Profile views" />
-</p>
