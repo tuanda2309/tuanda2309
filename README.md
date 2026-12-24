@@ -23,7 +23,6 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
 
 - I come from Viet Nam
 - Behind the crypto charts, stock movements, and the rise of AI, data is always speaking — I chose data science to understand what it’s saying
-- I make games for fun, and I’m a Manchester United fan
 
 <br clear="right" />
 
