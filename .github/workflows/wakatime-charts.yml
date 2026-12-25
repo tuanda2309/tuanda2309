@@ -16,24 +16,24 @@ jobs:
       - uses: actions/checkout@v4
       - shell: python
         env:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
         run: |
-          import html, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+          import html, json, os, sys, time, urllib.error, urllib.request
 
-          key = os.environ.get("WAKATIME_API_KEY", "").strip()
-          if not key:
-              sys.exit("::error::Secret WAKATIME_API_KEY đang trống")
-          url = "https://wakatime.com/api/v1/users/current/stats/last_7_days?" + urllib.parse.urlencode({"api_key": key})
+          token = os.environ.get("WAKATIME_TOKEN", "").strip()
+          if not token:
+              sys.exit("::error::Secret WAKATIME_TOKEN đang trống")
+          url = "https://wakatime.com/api/v1/users/current/stats/last_7_days"
 
           for attempt in range(4):
               try:
-                  req = urllib.request.Request(url, headers={"User-Agent": "profile-readme"})
+                  req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": "profile-readme"})
                   with urllib.request.urlopen(req, timeout=60) as r:
                       status, body = r.status, r.read()
               except urllib.error.HTTPError as e:
                   sys.exit(f"::error::WakaTime trả về HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
               data = json.loads(body).get("data") or {}
-              if status == 200 and "languages" in data and "projects" in data:
+              if status == 200 and "languages" in data:
                   break
               print(f"HTTP {status}: WakaTime chưa tính xong, chờ 60 giây")
               time.sleep(60)
@@ -62,7 +62,7 @@ jobs:
 
           os.makedirs("images", exist_ok=True)
           chart("Weekly Language Stats", data["languages"], "wakatime_weekly_language_stats")
-          chart("Weekly Project Stats", data["projects"], "wakatime_weekly_project_stats")
+          chart("Weekly Project Stats", data.get("projects", []), "wakatime_weekly_project_stats")
           print("Đã cập nhật 2 biểu đồ")
       - run: |
           git config user.name "github-actions[bot]"
