@@ -5,15 +5,67 @@ on:
   schedule:
     - cron: "0 0 * * *"
 
+permissions:
+  contents: write
+
 jobs:
   update-charts:
     name: Update wakatime stats charts
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - uses: dvjn/wakatime-charts@master
-        with:
+      - uses: actions/checkout@v4
+      - shell: python
+        env:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BRANCH_NAME: main 
+        run: |
+          import html, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+
+          key = os.environ.get("WAKATIME_API_KEY", "").strip()
+          if not key:
+              sys.exit("::error::Secret WAKATIME_API_KEY đang trống")
+          url = "https://wakatime.com/api/v1/users/current/stats/last_7_days?" + urllib.parse.urlencode({"api_key": key})
+
+          for attempt in range(4):
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "profile-readme"})
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      status, body = r.status, r.read()
+              except urllib.error.HTTPError as e:
+                  sys.exit(f"::error::WakaTime trả về HTTP {e.code}: {e.read().decode(errors='replace')[:300]}")
+              data = json.loads(body).get("data") or {}
+              if status == 200 and "languages" in data and "projects" in data:
+                  break
+              print(f"HTTP {status}: WakaTime chưa tính xong, chờ 60 giây")
+              time.sleep(60)
+          else:
+              print("::warning::Số liệu chưa sẵn sàng, giữ biểu đồ cũ")
+              sys.exit(0)
+
+          def chart(title, items, name):
+              rows = items[:5]
+              top = max((i["total_seconds"] for i in rows), default=0) or 1
+              h = 60 + 34 * max(len(rows), 1)
+              out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{h}" viewBox="0 0 480 {h}" font-family="Segoe UI,Ubuntu,sans-serif" font-size="14">',
+                     f'<rect width="480" height="{h}" rx="6" fill="#1a1b27"/>',
+                     f'<text x="18" y="32" font-size="18" font-weight="600" fill="#70a5fd">{title}</text>']
+              for n, i in enumerate(rows):
+                  y = 52 + 34 * n
+                  width = max(4, 200 * i["total_seconds"] / top)
+                  out.append(f'<g fill="#c0caf5"><text x="18" y="{y + 14}">{html.escape(i["name"][:18])}</text>'
+                             f'<text x="170" y="{y + 14}">{html.escape(i.get("text", ""))}</text></g>'
+                             f'<rect x="262" y="{y}" width="{width:.0f}" height="18" rx="3" fill="#bf91f3"/>')
+              if not rows:
+                  out.append('<text x="18" y="70" fill="#c0caf5">No coding activity in the last 7 days</text>')
+              out.append("</svg>")
+              with open(f"images/{name}.svg", "w", encoding="utf-8") as f:
+                  f.write("".join(out))
+
+          os.makedirs("images", exist_ok=True)
+          chart("Weekly Language Stats", data["languages"], "wakatime_weekly_language_stats")
+          chart("Weekly Project Stats", data["projects"], "wakatime_weekly_project_stats")
+          print("Đã cập nhật 2 biểu đồ")
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/wakatime_*.svg
+          git diff --cached --quiet || (git commit -m "Update WakaTime charts" && git pull --rebase && git push)
