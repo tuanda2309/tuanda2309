@@ -92,8 +92,8 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
 </p>
 
 <p align="center">
-  <img src="images/wakatime_weekly_language_stats.svg" alt="Weekly language stats" />
-  <img src="images/wakatime_weekly_project_stats.svg" alt="Weekly project stats" />
+  <img width="48%" src="images/wakatime_weekly_language_stats.svg" alt="Weekly language stats" />
+  <img width="48%" src="images/wakatime_weekly_project_stats.svg" alt="Weekly project stats" />
 </p>
 
 <p align="center">
