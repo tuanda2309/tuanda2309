@@ -82,9 +82,8 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
   <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar" />
 </p>
 
-<details>
-<summary><b>More analytics</b></summary>
-<br>
+## More analytics
+
 <p align="center">
   <img src="https://github-profile-summary-cards-steel.vercel.app/api/cards/profile-details?username=tuanda2309&theme=tokyonight" width="100%" alt="Profile details" />
   <img src="https://github-profile-summary-cards-steel.vercel.app/api/cards/repos-per-language?username=tuanda2309&theme=tokyonight" width="32%" alt="Repos per language" />
@@ -96,7 +95,6 @@ Hi, I’m **Tuan (Đoàn Anh Tuấn)**, a Data Analyst with a background in Info
   <img src="images/wakatime_weekly_language_stats.svg" alt="Weekly language stats" />
   <img src="images/wakatime_weekly_project_stats.svg" alt="Weekly project stats" />
 </p>
-</details>
 
 <p align="center">
   <picture>
